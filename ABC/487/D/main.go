@@ -210,10 +210,10 @@ func main() {
 	a := sub(t[0], s[0])
 	b := sub(t[m-1], s[n-1])
 
-	u := make(map[Pos]struct{})
+	u := make(map[Pos]bool)
 	for _, d := range []Pos{a, b} {
 		for i := 0; i < n; i++ {
-			u[add(s[i], d)] = struct{}{}
+			u[add(s[i], d)] = true
 		}
 	}
 
